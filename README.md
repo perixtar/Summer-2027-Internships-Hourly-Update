@@ -1,4 +1,4 @@
-# Who Is Hiring 2025
+# Who Is Hiring 2026
 
 🌷 This repo is designed to centralize job information and real-time hiring status from tech companies, offering you up-to-date insights and timelines to keep you informed on the latest hiring activities.
 
@@ -11,7 +11,7 @@
 <div align="center">
 	<h3>✌️ Join the community for more real-time tech hiring status updates 🐳</h3>
   <div>
-      <a href="https://discord.gg/awsKHewRGC">
+      <a href="https://discord.gg/kSbWpSGUTH">
       <img src="join.png" width="300" alt="Email">
       </a>
   </div> 
